@@ -1,0 +1,23 @@
+body.toplevel_page_floor-plan-studio #wpcontent {
+  padding-left: 0;
+  padding-right: 0;
+}
+body.toplevel_page_floor-plan-studio #wpbody-content {
+  padding-bottom: 0;
+}
+body.toplevel_page_floor-plan-studio #wpfooter {
+  display: none;
+}
+.fps-dashboard iframe {
+  width: 100%;
+  height: calc(100vh - 32px);
+  height: calc(100dvh - 32px);
+  min-height: 520px;
+  display: block;
+  border: 0;
+}
+@media (max-width: 782px) {
+  .fps-dashboard iframe {
+    height: calc(100dvh - 46px);
+  }
+}

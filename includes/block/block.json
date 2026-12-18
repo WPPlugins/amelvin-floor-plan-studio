@@ -1,0 +1,45 @@
+{
+  "apiVersion": 3,
+  "name": "floor-plan-studio/map",
+  "version": "1.0.1",
+  "title": "Floor Plan Studio",
+  "category": "embed",
+  "icon": "layout",
+  "description": "Add a published exhibition map and stand directory.",
+  "textdomain": "amelvin-floor-plan-studio",
+  "keywords": [
+    "stand",
+    "exhibitors",
+    "planta"
+  ],
+  "attributes": {
+    "id": {
+      "type": "integer",
+      "default": 0
+    },
+    "height": {
+      "type": "integer",
+      "default": 720
+    },
+    "lang": {
+      "type": "string",
+      "default": "auto"
+    },
+    "view": {
+      "type": "string",
+      "default": ""
+    },
+    "stand": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  },
+  "editorScript": "fps-map-block"
+}

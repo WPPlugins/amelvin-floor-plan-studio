@@ -1,0 +1,595 @@
+[hidden] {
+  display: none !important;
+}
+:root {
+  --muted: #526a74;
+}
+header {
+  padding: 12px clamp(14px, 2.4vw, 36px);
+  background: #11343b;
+}
+header nav,
+.plan-tools,
+.subbar,
+.shelf-head,
+.preview-head,
+.plan-bar,
+.options,
+.wp-actions,
+.names-toggle,
+.approval,
+.share-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+header nav {
+  justify-content: flex-end;
+}
+header small {
+  font-size: 10px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+}
+header .studio-brand strong {
+  line-height: 1.18;
+}
+header button {
+  min-height: 38px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 12px;
+}
+header button:hover,
+header button:focus-visible {
+  background: #356467;
+}
+header #new {
+  color: #133b38;
+  background: #d3f5e9;
+  border-color: transparent;
+}
+header #new:hover {
+  background: #b3ead9;
+}
+#wideEditor {
+  padding: 8px;
+  display: grid;
+  place-items: center;
+}
+#wideEditor svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+main {
+  max-width: 1800px;
+  padding: clamp(12px, 1.8vw, 26px);
+}
+#setup.import-shell {
+  min-height: 0;
+  margin: 6px auto;
+  max-width: 1140px;
+  border-radius: 20px;
+}
+.import-side,
+.sample-side {
+  padding: clamp(22px, 2.75vw, 39px);
+}
+#importTitle {
+  font-size: clamp(28px, 3.8vw, 44px);
+}
+.json-alt {
+  margin: 8px 0;
+}
+#busy:empty {
+  display: none;
+}
+.text-btn {
+  color: var(--brand);
+  border: none;
+  background: none;
+  padding: 3px 0;
+  font-size: 12px;
+  text-align: left;
+}
+.text-btn:hover {
+  text-decoration: underline;
+  background: none;
+}
+#review {
+  margin-top: 0;
+}
+.plan-bar,
+.subbar,
+.shelf-head,
+.preview-head {
+  justify-content: space-between;
+}
+.plan-identity {
+  flex: 1;
+  min-width: 190px;
+}
+#eventTitle {
+  outline: none;
+  font-size: 10px;
+}
+#planName {
+  font-weight: 730;
+  font-size: clamp(20px, 2.1vw, 30px);
+  color: var(--ink);
+  letter-spacing: -0.7px;
+  border: 1px solid transparent;
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  padding: 0 6px;
+  margin: 2px 0 0 -7px;
+  border-radius: 7px;
+  line-height: 1.35;
+}
+#planName:hover,
+#planName:focus {
+  border-color: #b9d1ce;
+  background: white;
+}
+.statbar {
+  padding: 7px 0;
+  gap: 12px;
+  margin: 0;
+}
+.statbar strong {
+  font-size: 14px;
+}
+.plan-tools button,
+.wp-actions button,
+.share-actions button,
+.share-actions a,
+.wp-actions a,
+#downloads button,
+.toolbar button {
+  font-size: 12px;
+  padding: 8px 11px;
+}
+.primary:not(:disabled):hover {
+  background: #095854;
+}
+#liveInfo,
+.howto {
+  padding: 9px 13px;
+  border: 1px solid #c2ded6;
+  border-radius: 10px;
+  background: #e1f3eb;
+}
+#liveInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 5px 0;
+  font-size: 12px;
+}
+.share-actions input {
+  font-family: ui-monospace, monospace;
+  width: min(237px, 100%);
+  min-height: 34px;
+  background: #fff;
+  border: 1px solid #bfd7d4;
+  border-radius: 6px;
+  padding: 6px 9px;
+  color: #245651;
+}
+.share-actions a,
+.wp-actions a {
+  font-weight: 700;
+  color: var(--brand);
+}
+.options {
+  gap: 7px 22px;
+  margin: 5px 0 14px;
+  padding: 7px 0;
+  border-top: 1px solid #d5e2e1;
+  font-size: 12px;
+}
+.options details {
+  margin: 0;
+  color: var(--brand);
+  font-weight: 600;
+}
+.options details[open] {
+  flex: 100%;
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+}
+#warnings {
+  max-height: 160px;
+  overflow: auto;
+  color: var(--muted);
+  font-weight: 400;
+}
+#downloads .actions {
+  margin-top: 8px;
+  align-items: center;
+}
+.names-toggle {
+  margin-left: auto;
+}
+input[type='checkbox'] {
+  accent-color: var(--brand);
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 0;
+  vertical-align: middle;
+}
+.options label {
+  color: #33535d;
+}
+#workspace {
+  min-height: 0;
+  grid-template-columns: clamp(215px, 21%, 310px) minmax(0, 1fr) clamp(215px, 20%, 290px);
+}
+.side {
+  max-height: max(590px, calc(100dvh - 223px));
+}
+.map {
+  min-height: calc(100dvh - 242px);
+}
+.canvas-wrap {
+  min-height: 395px;
+}
+.toolbar {
+  padding: 9px;
+  gap: 6px;
+}
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+#profileBody {
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+#profileBody button {
+  max-width: 100%;
+}
+#profileBody p {
+  margin-bottom: 10px;
+}
+#profileBody > .primary {
+  margin-top: 14px;
+}
+#notification {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  padding: 12px 18px;
+  font-size: 13px;
+  border-radius: 10px;
+  background: #144346;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 6px 24px #143c4533;
+  max-width: min(95%, 680px);
+  width: max-content;
+}
+#notification[data-warning='true'] {
+  background: #8c3020;
+}
+#library {
+  max-width: 1150px;
+  margin: 30px auto;
+}
+#filterPlans {
+  width: min(270px, 100%);
+  margin: 0;
+}
+.shelf-head {
+  margin-bottom: 14px;
+}
+#shelf {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.plan-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #d5e4e3;
+  background: #fff;
+  border-radius: 14px;
+}
+.plan-tile {
+  background: #edf5f2;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 66px;
+  flex: none;
+  border-radius: 8px;
+}
+.plan-tile svg {
+  width: 39px;
+  height: 39px;
+  fill: #d6e8e4;
+  stroke: #377e75;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.plan-copy {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.plan-copy h2 {
+  margin-bottom: 3px;
+  letter-spacing: -0.3px;
+  line-height: 1.3;
+}
+.plan-copy small {
+  color: var(--muted);
+}
+.status {
+  font-size: 10px;
+  font-weight: 720;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #386463;
+  display: block;
+  margin: 0 0 3px;
+}
+.wp-actions {
+  gap: 6px;
+}
+.warn {
+  color: #913c2b;
+}
+.howto {
+  margin-top: 24px;
+  padding: 16px 18px;
+  background: #e8f2f0;
+}
+.howto p {
+  margin: 3px 0;
+  font-size: 13px;
+}
+.modal,
+#publicPreview {
+  color: var(--ink);
+  width: min(495px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 15px 70px #12222a55;
+}
+dialog::backdrop {
+  background: #102831ad;
+}
+.modal h2 {
+  font-size: 24px;
+  letter-spacing: -0.6px;
+  line-height: 1.15;
+  margin: 6px 0 12px;
+}
+.modal p {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.modal p:empty {
+  display: none;
+}
+.approval {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  font-weight: 600;
+  font-size: 13px;
+  margin: 20px 0;
+}
+.approval input {
+  margin-top: 2px;
+}
+.modal .actions {
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+#publicLayers {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+#publicLayers span {
+  background: #def1eb;
+  border-radius: 5px;
+  font-size: 11px;
+  color: #12695e;
+  padding: 4px 7px;
+  font-weight: 650;
+}
+#publicPreview {
+  width: calc(100% - 24px);
+  height: calc(100dvh - 24px);
+  padding: 0;
+}
+.preview-head {
+  padding: 8px 13px;
+}
+.preview-head h2 {
+  margin: 0;
+  font-size: 16px;
+}
+.preview-head button {
+  padding: 6px 13px;
+}
+#previewIframe {
+  display: block;
+  width: 100%;
+  height: calc(100% - 52px);
+  border: 0;
+}
+@media (max-width: 1030px) {
+  #workspace {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  #profile {
+    grid-column: 1/-1;
+  }
+  #profileBody {
+    max-height: 320px;
+  }
+  .plan-item {
+    flex-wrap: wrap;
+  }
+  .wp-actions {
+    flex: 100%;
+  }
+  .plan-tile {
+    width: 58px;
+  }
+  .plan-tools {
+    gap: 5px;
+  }
+  .plan-tools button {
+    padding: 8px 9px;
+  }
+}
+@media (min-width: 1031px) and (max-width: 1050px) {
+  #profile {
+    grid-column: auto;
+  }
+}
+@media (max-width: 850px) {
+  .plan-identity {
+    flex: 100%;
+  }
+  .plan-item {
+    gap: 10px;
+  }
+  #library {
+    margin: 15px auto;
+  }
+  .names-toggle {
+    margin-left: 0;
+  }
+  .import-side,
+  .sample-side {
+    padding: 18px;
+  }
+  .file-card {
+    padding: 9px;
+    gap: 7px;
+  }
+  .file-tile {
+    width: 33px;
+    height: 33px;
+  }
+}
+@media (max-width: 680px) {
+  header {
+    padding: 10px;
+    gap: 6px;
+  }
+  .studio-brand {
+    gap: 6px;
+  }
+  header .studio-brand strong {
+    font-size: 15px;
+  }
+  header small {
+    font-size: 9px;
+  }
+  header nav {
+    gap: 5px;
+  }
+  header button {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+  #wideEditor {
+    display: none;
+  }
+  #workspace {
+    display: flex;
+  }
+  .map {
+    min-height: 0;
+  }
+  .canvas-wrap {
+    min-height: 390px;
+  }
+  .side {
+    max-height: 420px;
+  }
+  #profile {
+    max-height: none;
+  }
+  #workspace[data-view='list'] #profile {
+    display: none;
+  }
+  #mobile-nav button {
+    flex: 1;
+  }
+  .plan-tools button {
+    font-size: 11px;
+    flex: 1;
+  }
+  .plan-tools {
+    flex: 100%;
+  }
+  .statbar {
+    gap: 5px 12px;
+  }
+  .plan-tools button {
+    padding: 7px;
+    min-height: 39px;
+  }
+  .share-actions input {
+    flex: 100%;
+  }
+  .file-tile {
+    display: none;
+  }
+  .modal {
+    padding: 17px;
+  }
+  .plan-copy h2 {
+    font-size: 16px;
+  }
+  .plan-item {
+    padding: 13px;
+  }
+  .plan-tile {
+    display: none;
+  }
+  #setup.import-shell {
+    margin: 0 auto;
+  }
+  #filterPlans {
+    width: 100%;
+  }
+  .style-grid select {
+    min-width: 0;
+  }
+  .layer-row {
+    grid-template-columns: minmax(0, 1fr) minmax(65px, 0.7fr) auto;
+  }
+  .layer-name {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+  .layer-opacity {
+    gap: 2px;
+  }
+}

@@ -1,0 +1,71 @@
+<header>
+  <div class="brand" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 11h8v10m0-18v4h10m-5 4v10" /></svg>
+  </div>
+  <div class="heading">
+    <div id="kicker"></div>
+    <h1 id="eventName"></h1>
+  </div>
+  <button id="language">PT</button>
+  <button id="expand">
+    <svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5" /></svg>
+  </button>
+</header>
+<main id="viewer">
+  <aside id="directory">
+    <div class="finder">
+      <label for="search"
+        ><svg aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="6.8" />
+          <path d="m15 15 6 6" /></svg
+        ><input id="search" type="search" autocomplete="off"
+      /></label>
+      <select id="sector" hidden></select>
+      <div class="bar"><strong id="directoryName"></strong><small id="count" aria-live="polite"></small></div>
+    </div>
+    <div id="list"></div>
+  </aside>
+  <div id="space">
+    <section id="surface">
+      <canvas id="map" tabindex="0"></canvas>
+      <div class="switch controls"><button id="mode2">2D</button><button id="mode3">3D</button></div>
+      <div class="navigation controls">
+        <button id="zoomIn">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+        </button>
+        <button id="zoomOut">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg>
+        </button>
+        <button id="reset">
+          <svg viewBox="0 0 24 24"><path d="M8 3v5H3m13-5v5h5m0 8h-5v5m-8 0v-5H3" /></svg>
+        </button>
+        <button id="rotL">
+          <svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7" /></svg>
+        </button>
+        <button id="rotR">
+          <svg viewBox="0 0 24 24"><path d="M20 4v6h-6m6 0a8 8 0 1 0-1 7" /></svg>
+        </button>
+      </div>
+      <div class="controls" id="layers" hidden>
+        <input type="checkbox" id="stands" /><input type="checkbox" id="labels" /><input
+          type="checkbox"
+          id="arch"
+        />
+      </div>
+      <div id="hint"></div>
+    </section>
+    <article id="detail" hidden aria-live="polite">
+      <div id="badge"></div>
+      <div class="identity">
+        <h2 id="company"></h2>
+        <p id="meta"></p>
+      </div>
+      <div id="commands"><button id="locate"></button><button id="share"></button></div>
+      <button id="dismiss">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6" /></svg>
+      </button>
+    </article>
+    <nav><button id="mapView" class="active"></button><button id="listView"></button></nav>
+  </div>
+</main>
+<noscript>Enable JavaScript to explore this floor plan.</noscript>
